@@ -12,4 +12,13 @@
 * > > Failed auth example: https://northbridgetech.org/dev/nexus/api/auth/auth?username=any&password=any
 * > > Passing auth example: https://northbridgetech.org/dev/nexus/api/auth/auth?username=gooduser&password=any
 
+## Login page links to a "Recover Username" page
+
+## Login page links to a "Recover Password" page
+
+## Recover Username page has field for email address
+* POST to api recover endpoint, TBD
+
+## Recover Password page has field for username
+* POST to api reset endpoint, TBD
 
